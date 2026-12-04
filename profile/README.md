@@ -171,7 +171,7 @@
 | tech-innovators | Sir Ian | Sir Eddie | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-tech-innovators-1) |
 | ths-26-27-junkyrats-tech | Sir Eddie | Sir Rain | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-junkyrats-tech-5) |
 | outcast | Sir Ian | Sir Eddie | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-outcast) |
-| team-ppol | Sir Eddie | Sir Kevin | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-team-jpol) |
+| team-ppol | Sir Eddie | Sir Kevin | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-team-pol) |
 | autumn-8 | Sir Rain | Sir Eddie | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-autumn-8) |
 | dozecore | Sir Eddie | Sir Rain | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-dozecore) |
 | cykos | Sir Rain | Sir Kevin | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-cykos-1) |
