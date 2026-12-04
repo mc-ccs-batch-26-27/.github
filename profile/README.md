@@ -174,7 +174,6 @@
 | team-ppol | Sir Eddie | Sir Kevin | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-team-pol) |
 | autumn-8 | Sir Rain | Sir Eddie | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-autumn-8) |
 | dozecore | Sir Eddie | Sir Rain | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-dozecore) |
-| cykos | Sir Rain | Sir Kevin | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-cykos-1) |
 | noire | Sir Kevin | Sir Ian | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-noire) |
 | brainwired | Sir Eddie | Sir Rain | [📄](https://github.com/mc-ccs-batch-26-27/BrainWired) |
 | succulents | Sir Rain | Sir Kevin | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-succulents-1) |
