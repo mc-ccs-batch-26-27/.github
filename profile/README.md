@@ -166,7 +166,7 @@
 | teampayaman | Sir Kevin | Sir Ian | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-teampayaman-1) |
 | gitgud | Sir Ian | Sir Eddie | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-gitgud-1) |
 | ctrl-alt-thesis | Sir Eddie | Sir Rain | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-ctrl-alt-thesis) |
-| gastisyon | Sir Ian | Sir Kevin | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-gastisyon-1) |
+| gastisyon | Sir Rain | Sir Kevin | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-gastisyon-1) |
 | bmmle-nexus | Sir Kevin | Sir Ian | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-bmmle-nexus) |
 | tech-innovators | Sir Ian | Sir Eddie | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-tech-innovators-1) |
 | ths-26-27-junkyrats-tech | Sir Eddie | Sir Rain | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-junkyrats-tech-5) |
@@ -180,4 +180,4 @@
 | ths-26-27-procrastinators-united | Sir Kevin | Sir Ian | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-procrastinators-united-1) |
 | 5ghz | Sir Ian | Sir Rain | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-5ghz) |
 | summer | Sir Kevin | Sir Ian | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-summer) |
-| ths101-wonder-pets | Sir Ian | Sir Eddie | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-ths101-wonder-pets-3) |
+| ths101-wonder-pets | Sir Eddie | Sir Ian | [📄](https://github.com/mc-ccs-batch-26-27/documentation-repository-ths101-wonder-pets-3) |
